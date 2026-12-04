@@ -1,0 +1,40 @@
+.caixa{
+    width: 800px;
+    height: 200px;
+    margin: 20px;
+   display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ret01{
+    width: 800px;
+    height: 100px;
+    margin: 20px;
+    background-color: blueviolet;
+}
+
+.cx01{
+    width: 250px;
+    height: 200px;
+    background-color: rgb(43, 144, 226);
+}
+
+.cx02{
+    width: 250px;
+    height: 200px;
+    background-color: rgb(43, 144, 226);
+}
+
+.cx03{
+    width: 250px;
+    height: 200px;
+    background-color: rgb(43, 144, 226);
+}
+
+.ret02{
+    width: 800px;
+    height: 100px;
+    margin: 20px;
+    background-color: blueviolet;
+}
